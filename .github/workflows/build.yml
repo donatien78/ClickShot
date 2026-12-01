@@ -19,8 +19,8 @@ jobs:
             name: windows
             hidden: "--hidden-import pynput.keyboard._win32 --hidden-import pynput.mouse._win32"
             flags: "--noconsole"
-          - os: macos-latest      # runner Apple Silicon -> binaire arm64 (M-series)
-            name: macos-arm64
+          - os: macos-13
+            name: macos-x86_64
             hidden: "--hidden-import pynput.keyboard._darwin --hidden-import pynput.mouse._darwin"
             flags: "--windowed"
           - os: ubuntu-latest
